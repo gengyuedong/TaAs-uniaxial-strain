@@ -1,0 +1,11 @@
+{
+ "g0_meV": 6.149647440519601,
+ "critical_strain_kx0_plane": [
+  -1.0452240322425348
+ ],
+ "critical_strain_ky0_plane": [
+  2.0325793945481125
+ ],
+ "dg_dstrain_kx0": 5.3908759712187,
+ "dg_dstrain_ky0": -2.6815442182696554
+}

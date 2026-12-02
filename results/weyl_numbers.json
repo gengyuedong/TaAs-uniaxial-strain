@@ -1,0 +1,49 @@
+{
+ "W1x": {
+  "E0": -13.900570926040912,
+  "slope_meV_per_pct": 25.427580975959923,
+  "strain_range_alive": [
+   -4.0,
+   4.0
+  ],
+  "EF_crossings_pct": [
+   0.5428321145600474
+  ]
+ },
+ "W1y": {
+  "E0": -13.90042012572068,
+  "slope_meV_per_pct": -20.106520471501536,
+  "strain_range_alive": [
+   -2.9,
+   4.0
+  ],
+  "EF_crossings_pct": [
+   -0.58799553217556
+  ]
+ },
+ "W2x": {
+  "E0": -3.300231593212799,
+  "slope_meV_per_pct": 14.716506823201435,
+  "strain_range_alive": [
+   -4.0,
+   4.0
+  ],
+  "EF_crossings_pct": [
+   0.2331926225940663
+  ]
+ },
+ "W2y": {
+  "E0": -3.300199422237027,
+  "slope_meV_per_pct": -19.830649019903603,
+  "strain_range_alive": [
+   -4.0,
+   4.0
+  ],
+  "EF_crossings_pct": [
+   -0.15432818086114947
+  ]
+ },
+ "critical": {
+  "W1y_annihilation": -3.008454681965542
+ }
+}

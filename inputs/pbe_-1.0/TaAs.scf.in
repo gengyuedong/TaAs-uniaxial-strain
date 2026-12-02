@@ -1,0 +1,31 @@
+&CONTROL
+  calculation = 'scf'
+  prefix = 'TaAs'
+  outdir = './tmp'
+  pseudo_dir = './pseudo'
+  verbosity = 'high'
+/
+&SYSTEM
+  ibrav = 0, nat = 4, ntyp = 2
+  ecutwfc = 50, ecutrho = 400
+  occupations = 'smearing', smearing = 'mv', degauss = 0.01
+  noncolin = .true., lspinorb = .true.
+/
+&ELECTRONS
+  conv_thr = 1.0d-9
+  mixing_beta = 0.4
+/
+ATOMIC_SPECIES
+Ta 180.94788 Ta.rel-pbe-spn-kjpaw_psl.1.0.0.UPF
+As 74.92160  As.rel-pbe-n-kjpaw_psl.1.0.0.UPF
+CELL_PARAMETERS angstrom
+  3.4260469234 0.0000000000 0.0000000000
+  0.0000000000 3.4606534580 0.0000000000
+  -1.7130234617 -1.7303267290 5.8748031190
+ATOMIC_POSITIONS crystal
+Ta 0.2502925095 0.7502925095 0.5005850190
+Ta -0.0001345833 -0.0001345833 -0.0002691665
+As 0.6676323154 0.1676323154 0.3352646308
+As 0.4174097584 0.4174097584 0.8348195167
+K_POINTS automatic
+8 8 8 0 0 0

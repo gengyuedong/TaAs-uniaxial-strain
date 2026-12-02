@@ -1,0 +1,2 @@
+strain_%  E_F(eV)  nodes  W1  W2  chi_sum  n(chi=+1)  n(chi=-1)  n(chi=0)  E_W1(meV)  E_W2(meV)  DOS(E_F)
+   +0.0  15.2946     24   8  16        0         12         12         0      -15.8       -2.6     0.125
